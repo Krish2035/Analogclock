@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 400px;
+    height: 400px;
+    background-color: #333;
+    border-radius: 50%;
+    border: 5px solid white;
+    position: relative;
+}
+
+/* Number Positioning */
+.number {
+    position: absolute;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.n12 {
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.n6 {
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.n3 {
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.n9 {
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* Hand Base Styles */
+.hand {
+    position: absolute;
+    bottom: 50%;
+    /* Start at the center */
+    left: 50%;
+    transform-origin: bottom;
+    /* Rotate from the bottom of the hand */
+    background-color: white;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    transform: translateX(-50%) rotate(0deg);
+}
+
+.hour-hand {
+    width: 6px;
+    height: 80px;
+    z-index: 3;
+}
+
+.minute-hand {
+    width: 4px;
+    height: 130px;
+    z-index: 2;
+}
+
+.second-hand {
+    width: 2px;
+    height: 150px;
+    background-color: red;
+    /* Red for the second hand */
+    z-index: 1;
+}
+
+.circle {
+    width: 15px;
+    height: 15px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+}
